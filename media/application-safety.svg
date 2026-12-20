@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#27353b"/></pattern></defs><path fill="#10171b" d="M0 0h480v230H0z"/><path fill="url(#g)" d="M0 0h480v230H0z"/>
+<path fill="none" stroke="#69828b" d="M24 40V22h18m396 0h18v18M24 190v18h18m396 0h18v-18"/>
+<g fill="none" stroke="#708790" stroke-width="2"><path d="m83 151 114-54h87l115 54M91 176l128-68h43l128 68m-140-62 48 62m-63-62-49 62M132 128V75l46-19 49 19v23m-95-23h95m-76 44V91h24v15m-3-31V56M318 112V75l29-13 36 13v66m-65-66h65"/><path d="M242 119v16m0 8v27" stroke-dasharray="5 8"/></g>
+<path d="m321 119 28-15 30 12-30 18z" fill="#83cbd9" fill-opacity=".2" stroke="#83cbd9" stroke-width="2"/><circle cx="350" cy="119" r="4" fill="#c3f1f8"/>
+<text x="45" y="39" fill="#d0dce0" font-family="monospace" font-size="12">FIXED SITE / SAFETY REVIEW</text><text x="45" y="198" fill="#a6bdc3" font-family="monospace" font-size="10">SCHEMATIC / ILLUSTRATIVE</text></svg>
